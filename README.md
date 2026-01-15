@@ -1,4 +1,4 @@
-# Hi 👋, I'm Srijan Ghosh
+# Hi 👋, I'm Sriijan Ghosh
 
 ### A passionate AI and ML engineer
 
